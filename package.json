@@ -1,0 +1,11 @@
+{
+  "name": "stream24",
+  "version": "1.0.0",
+  "description": "Automated 24/7 live-streaming engine built with Node.js and FFmpeg",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["ffmpeg", "streaming", "rtmp", "live-stream", "nodejs"],
+  "license": "MIT"
+}
